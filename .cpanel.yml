@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/wbtm8yn3zdm0/public_html/
+    - /bin/cp -R public_html/. $DEPLOYPATH
