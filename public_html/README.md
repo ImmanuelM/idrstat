@@ -79,8 +79,8 @@ See [DEPLOYMENT_GUIDE.md](../DEPLOYMENT_GUIDE.md) for complete deployment instru
 
 Dr. Immanuelle Manohar (formerly Immanuel Manohar)
 - Email: Via contact form
-- Google Scholar: [Profile Link](https://scholar.google.com/citations?user=owpYBT0AAAAJ&hl=en)
-- LinkedIn: [Profile Link](https://www.linkedin.com/in/immanuel-manohar-b6a89a14)
+- Google Scholar: [Profile Link](https://scholar.google.com/citations?user=mRWWEVgAAAAJ&hl=en)
+- LinkedIn: [Profile Link](https://www.linkedin.com/in/itiya/)
 
 ---
 
