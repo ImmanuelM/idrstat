@@ -1,0 +1,8 @@
+# Hosting-account files: never commit
+ssl/
+mail/
+logs/
+access-logs/
+etc/
+tmp/
+*.zip
